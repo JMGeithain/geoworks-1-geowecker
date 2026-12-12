@@ -1,0 +1,5 @@
+build/
+*.geo
+!g1wecker.geo
+*.bin
+__pycache__/

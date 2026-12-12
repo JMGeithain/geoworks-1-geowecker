@@ -1,0 +1,29 @@
+{
+  "backend": "ensemble12",
+  "cpu": "8086",
+  "kind": "application",
+  "long_name": "GeoWecker",
+  "name": "g1wecker",
+  "native_runtime_tested": false,
+  "schema": 1,
+  "sources": [
+    {
+      "language": "nasm",
+      "path": "geowecker.nasm"
+    }
+  ],
+  "token": "G1GW",
+  "view": {
+    "height": 460,
+    "width": 640,
+    "max_width": 2048,
+    "max_height": 1536
+  },
+  "icon": {
+    "art": "icon.txt"
+  },
+  "window_hint": [
+    7,
+    2
+  ]
+}
